@@ -3,9 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vimacademy</title>
+    <title>Register a Course</title>
+    <link rel="stylesheet" href="register.css">
 </head>
+
 <body>
-    <h1>Register a Course</h1>
+    <h1>Kickstart your Revolution with this Course</h1>
+    
+    <form action="http://localhost:8080/vimacademy/courses/register" method="post">
+        <label for="name">Name:</label>
+        <input type="text" name="name"><br>
+
+        <label for="emailId">Email:</label>
+        <input type="email" name="emailId"><br>
+
+        <label for="courseName">Course:</label>
+        <select name="courseName" id="">
+            <option value="Communism">Communism</option>
+            <option value="Nazism">Nazism</option>
+            <option value="Facism">Fascism</option>
+        </select><br>
+
+        <button type="submit">Submit</button>
+    </form>
 </body>
 </html>
