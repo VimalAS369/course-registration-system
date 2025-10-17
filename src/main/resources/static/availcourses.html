@@ -3,9 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vimacademy</title>
+    <title>Available Courses</title>
+    <link rel="stylesheet" href="availcourses.css">
+    <script type="text/javascript" src="availcourses.js"></script>
 </head>
 <body>
     <h1>Available Courses</h1>
+
+    <table>
+        <tr>
+            <th>Course Id</th>
+            <th>Course Name</th>
+            <th>Trainer</th>
+            <th>Duration (weeks)</th>
+        </tr>
+
+        <tbody id="courseTable"></tbody>
+    </table>
+
+    <script type="text/javascript">
+        window.onload = function() {
+            showCourses();
+        };
+    </script>
 </body>
 </html>
