@@ -3,9 +3,27 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vimacademy</title>
+    <title>Enrolled Students</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="text/javascript" src="script.js"></script>
 </head>
 <body>
     <h1>Enrolled Students</h1>
+
+    <table>
+        <tr>
+            <th>Name</th>
+            <th>Email Id</th>
+            <th>Course Name</th>
+        </tr>
+
+        <tbody id="enrolledTable"></tbody>
+    </table>
+
+    <script type="text/javascript">
+        window.onload = function() {
+            showEnrolled();
+        };
+    </script>
 </body>
 </html>
